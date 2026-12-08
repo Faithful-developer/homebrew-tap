@@ -1,6 +1,6 @@
 cask "claudometer" do
-  version "0.7.0"
-  sha256 "33fbb64f48a1c532e93a2518998c6867030a3bdd1d0aac3d49141cac74f43207"
+  version "0.7.1"
+  sha256 "d4b78d0163cd2806815377bc00b8ad08bf07a807b0254647fcd1aec7cd216bb5"
 
   url "https://github.com/Faithful-developer/claudometer/releases/download/v#{version}/Claudometer-#{version}.dmg"
   name "Claudometer"
